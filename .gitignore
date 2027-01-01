@@ -30,3 +30,11 @@
 *.exe
 *.out
 *.app
+
+# Carpetas
+engine/
+build/
+results/
+
+# editor
+.vscode/
